@@ -1,0 +1,215 @@
+{
+  "checked_by_calculation": [
+    {
+      "abs_diff": 2.0,
+      "claim": "Fourier-space nonlocal projector prefactor (-1)^l for l=1",
+      "computed_value": 1.0,
+      "flagged": true,
+      "id": "AUD-01",
+      "note": "Rayleigh expansion yields (-i)^l (+i)^l = +1 for all l; HGH98 Eq. (6) prints (-1)^l (and GTH96 Eq. (8) prints '-'), which turns repulsive p-core projectors attractive.",
+      "printed_value": -1.0,
+      "rel_diff": 2.0,
+      "source": "arXiv:cond-mat/9803286 (HGH98) Eq. (6), p. 2"
+    },
+    {
+      "abs_diff": 0.16947987677417736,
+      "claim": "Si indirect gap stability under printed p-channel minus sign",
+      "computed_value": 0.3481659115158556,
+      "flagged": true,
+      "id": "AUD-02",
+      "note": "Using the printed minus sign destroys the bulk Si LDA band structure compared with p_sign=+1.",
+      "printed_value": 0.5176457882900329,
+      "rel_diff": 0.3274051110007662,
+      "source": "arXiv:cond-mat/9803286 (HGH98) Eq. (6) + GTH96 Eq. (8)"
+    },
+    {
+      "abs_diff": 1.9300000000000006,
+      "claim": "Diamond (C) band gap E_g listed in Table II (7.4 eV) vs indirect gap (5.47 eV)",
+      "computed_value": 5.47,
+      "flagged": true,
+      "id": "AUD-03",
+      "note": "Table II lists 7.4 eV for diamond C (appropriate for optical direct Gamma transition; indirect fundamental gap is 5.47 eV).",
+      "printed_value": 7.4,
+      "rel_diff": 0.26081081081081087,
+      "source": "arXiv:1712.05685v2 (RMP 90, 021002) Table II, p. 13"
+    },
+    {
+      "abs_diff": 0.0003097345132743179,
+      "claim": "GaAs gamma_RB = |xi_{c,lh}^{max}| / a < 1",
+      "computed_value": 0.6053097345132743,
+      "flagged": false,
+      "id": "AUD-04",
+      "note": "Matches statement 'all of them have gamma_RB < 1' (3.42 / 5.65 = 0.6053).",
+      "printed_value": 0.605,
+      "rel_diff": 0.0005119578731806908,
+      "source": "arXiv:1712.05685v2 Table II, p. 13"
+    },
+    {
+      "abs_diff": 0.00017937580444815637,
+      "claim": "alpha-SiO2 Kane spatial extent L_c^(K) at F_0 = 1 V/Ang (sqrt(3.3^2 + 3^2))",
+      "computed_value": 4.459820624195552,
+      "flagged": false,
+      "id": "AUD-05",
+      "note": "Checks Fig. 5 solid blue curve value (~4.46 Ang) at F_0 = 1.0 V/Ang.",
+      "printed_value": 4.46,
+      "rel_diff": 4.021879023501264e-05,
+      "source": "arXiv:1712.05685v2 Eqs. (30)-(31), Fig. 5, p. 8"
+    },
+    {
+      "abs_diff": 0.08238719100804887,
+      "claim": "Teter-Pade minus Perdew-Zunger eps_xc at r_s = 0.01 (high-density core limit)",
+      "computed_value": 0.04241719100804886,
+      "flagged": true,
+      "id": "AUD-06",
+      "note": "DISCREPANCY: magnitude matches (~0.04 Ha), but sign is inverted relative to printed 'Pade - best' and 'PZ - best' columns (behaves as 'best - Pade' and 'best - PZ').",
+      "printed_value": -0.03997,
+      "rel_diff": 2.0612256944720757,
+      "source": "arXiv:mtrl-th/9512004v1 (GTH96) Table 7, p. 15"
+    },
+    {
+      "abs_diff": 0.0013352129831321383,
+      "claim": "Teter-Pade minus Perdew-Zunger eps_xc at r_s = 2.00",
+      "computed_value": 0.0005352129831321384,
+      "flagged": true,
+      "id": "AUD-07",
+      "note": "DISCREPANCY: same inverted sign convention as AUD-06 (Table 7 prints -8e-4 vs computed +5.4e-4 Ha for Teter-Pade minus PZ).",
+      "printed_value": -0.0007999999999999999,
+      "rel_diff": 1.669016228915173,
+      "source": "arXiv:mtrl-th/9512004v1 (GTH96) Table 7, p. 15"
+    },
+    {
+      "abs_diff": 5.551115123125783e-17,
+      "claim": "Teter-Pade a_0 matches exact Dirac exchange coefficient",
+      "computed_value": 0.45816529328314287,
+      "flagged": false,
+      "id": "AUD-08",
+      "note": "Exact match of leading 1/r_s exchange term.",
+      "printed_value": 0.4581652932831429,
+      "rel_diff": 1.211596601599247e-16,
+      "source": "arXiv:mtrl-th/9512004v1 (GTH96) Appendix, p. 14"
+    },
+    {
+      "abs_diff": 0.00017933495671296207,
+      "claim": "GKK02 MATLAB p=-hbar*([-NN:NN]'+kappa) sign matches k -> -inf outgoing channel",
+      "computed_value": 0.9999999886215121,
+      "flagged": false,
+      "id": "AUD-09",
+      "note": "Reproduces GKK02 Fig. 2.2 ground-ladder circle near |lambda|~0.996 and flags the extra zero row/col (12x12 vs 11x11) and flipped p sign convention relative to Eq. (2.18).",
+      "printed_value": 0.9998206536647991,
+      "rel_diff": 0.0001793671255495849,
+      "source": "arXiv:quant-ph/0111132v2 (GKK02) Fig. 2.2, p. 19"
+    },
+    {
+      "abs_diff": 1.247709600975212e-15,
+      "claim": "2D separable potential Gamma_0(F, pi/4) = 2 * Gamma_0'(F / sqrt(2))",
+      "computed_value": 1.072285269798577e-06,
+      "flagged": false,
+      "id": "AUD-10",
+      "note": "Tests GKK01 Eq. (15) exact additivity of decay widths for uncoupled lattices.",
+      "printed_value": 1.0722852710462867e-06,
+      "rel_diff": 1.1635985634286986e-09,
+      "source": "arXiv:physics/0010060v2 (GKK01) Eq. (15), p. 4"
+    },
+    {
+      "abs_diff": 0.0041817252693534535,
+      "claim": "Si direct Gamma gap GTH96 vs scalar-relativistic HGH98",
+      "computed_value": 2.54448332785875,
+      "flagged": false,
+      "id": "AUD-11",
+      "note": "Quantifies pseudopotential/scalar-relativistic sensitivity (~tens of meV) vs LDA band-gap underestimation (~0.85 eV at Gamma).",
+      "printed_value": 2.5486650531281034,
+      "rel_diff": 0.0016407512098229676,
+      "source": "GTH96 Table 5 vs HGH98 Table I + Eq. (20)"
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:1712.05685v2 (RMP 90, 021002, 2018)",
+      "status": "open_source_statement",
+      "summary": "Poses PC-1562 explicitly on p. 9: ab initio WS resonance calculations reported only for artificial periodic structures and model potentials, not real solids."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:quant-ph/0111132v2 (Phys. Rep. 366, 103, 2002)",
+      "status": "1d_exact_method",
+      "summary": "Establishes exact 1D Floquet-Bloch S-matrix and truncated B_N pole method; notes on p. 69 that 2D/3D extensions were largely unexplored."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:physics/0010060v2 (PRL 86, 3116, 2001)",
+      "status": "2d_model_only",
+      "summary": "First 2D extension of B_N method for model cosine optical lattice V=cos x+cos y-eps cos x cos y; demonstrates k_perp-dependent Gamma oscillation."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2104.08971 (PRB 104, L241201, 2021)",
+      "status": "ac_tddft_not_static_poles",
+      "summary": "Real-time TDDFT on bulk Si under ultrashort pulsed laser fields revealing transient Wannier-Stark/Floquet features; does not compute static-field complex-energy S-matrix poles or decay widths Gamma_{n,l}."
+    },
+    {
+      "id": "MAN-05",
+      "source": "arXiv:2401.17368 (PRB 109, 235421, 2024)",
+      "status": "hermitian_2d_tb",
+      "summary": "Floquet-Bloch theory for static electric drive on a 2D finite-band tight-binding honeycomb model; real quasienergies, no continuum escape or ab initio 3D crystal potential."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:cond-mat/0205633 (PRL 89, 117602, 2002)",
+      "status": "electric_enthalpy_metastable",
+      "summary": "First-principles Berry-phase electric enthalpy functional for insulators in finite fields; yields real polarization/susceptibilities on finite k-grids below critical field F_c, not complex resonance poles."
+    },
+    {
+      "id": "MAN-07",
+      "source": "arXiv:cond-mat/0309259 (PRB 69, 085106, 2004)",
+      "status": "berry_phase_dynamics",
+      "summary": "Time-dependent extension of Berry-phase polarization dynamics in electric fields."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:1503.01870 (PRB 92, 195144, 2015)",
+      "status": "topological_winding_tb",
+      "summary": "Links winding number / Chern number to Wannier-Stark ladder quantization (cited in RMP 90, 021002 Eq. (51))."
+    },
+    {
+      "id": "MAN-09",
+      "source": "arXiv:2606.26444 (Aug 2026)",
+      "status": "3d_tb_parallel_EB",
+      "summary": "Cubic tight-binding lattice under parallel electric and magnetic fields (Wannier-Stark-Landau localization); not ab initio complex WS resonances."
+    },
+    {
+      "id": "MAN-10",
+      "source": "arXiv:2610.38630 (2026)",
+      "status": "1d_rice_mele_model",
+      "summary": "Tilted 1D Rice-Mele chain exact Wannier-Stark offset; confirms ongoing 2026 activity remains model-based."
+    },
+    {
+      "id": "MAN-11",
+      "source": "Crossref 10.1103/PhysRevB.111.014313 (2025, arXiv:2411.11897)",
+      "status": "1d_bose_hubbard_wsl",
+      "summary": "Generalized WSL theorem in 1D interacting extended Bose-Hubbard models; not ab initio 3D solids."
+    },
+    {
+      "id": "MAN-12",
+      "source": "Crossref 10.1103/PhysRevB.68.125301 (Rosam et al. 2003)",
+      "status": "superlattice_exp_theory",
+      "summary": "Wannier-Stark lifetimes in GaAs/AlGaAs semiconductor superlattices under strong Zener tunneling (closed access; metadata via Crossref/OpenAlex and cited in RMP 90, 021002)."
+    },
+    {
+      "id": "MAN-13",
+      "source": "Crossref 10.1103/RevModPhys.63.91 (Nenciu 1991)",
+      "status": "rigorous_math_review",
+      "summary": "Foundational review of dynamics of band electrons in electric fields and Wannier-Stark resonances."
+    },
+    {
+      "id": "MAN-14",
+      "source": "Crossref 10.1103/PhysRevLett.37.1568 & Ann. Phys. 143, 33 (Avron 1976, 1982)",
+      "status": "math_foundations",
+      "summary": "Foundational papers defining Stark-ladder resonance lifetimes in periodic potentials."
+    }
+  ],
+  "n_checked_by_calculation": 11,
+  "n_flagged": 5,
+  "n_manual_reading_only": 14,
+  "schema": "pc1562-audit/1"
+}

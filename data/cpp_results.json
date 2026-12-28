@@ -1,0 +1,18 @@
+{
+  "schema": "pc1562-cpp/1",
+  "T1_max_err": 8.881784197e-16,
+  "T2_U_unitarity_err": 1.53210777398e-14,
+  "T2_S1D_unitarity_err": 9.43689570931e-14,
+  "T2_pole_diff": 4.65640626599e-15,
+  "T2_eig_res": 3.4202307058e-16,
+  "T3_hermiticity_err": 9.30950307468e-17,
+  "T3_vbm_diff_eV": 2.42591981564e-12,
+  "T3_eig_res": 3.15648673347e-15,
+  "T4_nch": 7,
+  "T4_dim": 63,
+  "T4_U_unitarity_err": 5.89306381471e-13,
+  "T4_S3D_unitarity_err": 1.57007740142e-12,
+  "T4_pole_diff": 3.37131428541e-14,
+  "T4_eig_res": 4.92873537672e-16,
+  "T5_lifetime_rel_err": 0
+}

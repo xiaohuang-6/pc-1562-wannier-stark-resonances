@@ -1,0 +1,25 @@
+PC-1562 VERIFICATION PASSED
+  T1_dirac_err: 6.524445514948298e-18
+  T2_1D_S_uni_err: 3.9968028886505635e-15
+  T2_2D_sep_dGam: 1.247709600975212e-15
+  T2_3D_S_uni_err: 4.8183679506519594e-14
+  T2_3D_sep_dGam_eV: 1.1520190183744727e-15
+  T2_CAP_dGam_rel: 0.013393170085116906
+  T3_C_Eg_Gamma_eV: 5.533919746157984
+  T3_C_Eg_ind_eV: 4.054316864046248
+  T3_SiC_Eg_Gamma_eV: 6.273607368060495
+  T3_Si_Eg_Gamma_eV: 2.5486650531281034
+  T3_Si_Eg_ind_eV: 0.5176457882900329
+  T4_3D_S_uni_err: 9.37028234277777e-14
+  T4_Si_field_points_with_poles: 8
+  T5_realtime_rel_diff: 1.929324851282767e-05
+  audit_checked: 11
+  audit_flagged: 5
+  audit_manual: 14
+  cpp_T1_max_err: 8.881784197e-16
+  cpp_T2_pole_diff: 4.65640626599e-15
+  cpp_T3_vbm_diff_eV: 2.42591981564e-12
+  cpp_T4_S3D_unitarity_err: 1.57007740142e-12
+  cpp_T4_pole_diff: 3.37131428541e-14
+  manifest_files: 26
+SUMMARY_JSON={"T1_dirac_err": 6.524445514948298e-18, "T2_1D_S_uni_err": 3.9968028886505635e-15, "T2_2D_sep_dGam": 1.247709600975212e-15, "T2_3D_S_uni_err": 4.8183679506519594e-14, "T2_3D_sep_dGam_eV": 1.1520190183744727e-15, "T2_CAP_dGam_rel": 0.013393170085116906, "T3_C_Eg_Gamma_eV": 5.533919746157984, "T3_C_Eg_ind_eV": 4.054316864046248, "T3_SiC_Eg_Gamma_eV": 6.273607368060495, "T3_Si_Eg_Gamma_eV": 2.5486650531281034, "T3_Si_Eg_ind_eV": 0.5176457882900329, "T4_3D_S_uni_err": 9.37028234277777e-14, "T4_Si_field_points_with_poles": 8, "T5_realtime_rel_diff": 1.929324851282767e-05, "audit_checked": 11, "audit_flagged": 5, "audit_manual": 14, "cpp_T1_max_err": 8.881784197e-16, "cpp_T2_pole_diff": 4.65640626599e-15, "cpp_T3_vbm_diff_eV": 2.42591981564e-12, "cpp_T4_S3D_unitarity_err": 1.57007740142e-12, "cpp_T4_pole_diff": 3.37131428541e-14, "manifest_files": 26}
